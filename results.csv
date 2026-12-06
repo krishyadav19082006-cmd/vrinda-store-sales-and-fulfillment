@@ -1,0 +1,39 @@
+Metric,Group,Value
+Monthly delivered sales (INR),2022-01,1724598
+Monthly delivered sales (INR),2022-02,1754073
+Monthly delivered sales (INR),2022-03,1825897
+Monthly delivered sales (INR),2022-04,1718065
+Monthly delivered sales (INR),2022-05,1694325
+Monthly delivered sales (INR),2022-06,1622338
+Monthly delivered sales (INR),2022-07,1640566
+Monthly delivered sales (INR),2022-08,1684916
+Monthly delivered sales (INR),2022-09,1585016
+Monthly delivered sales (INR),2022-10,1513971
+Monthly delivered sales (INR),2022-11,1462714
+Monthly delivered sales (INR),2022-12,1484065
+Top categories by delivered units,Set,11820
+Top categories by delivered units,kurta,9541
+Top categories by delivered units,Femaleestern Dress,3607
+Top categories by delivered units,Top,2048
+Top categories by delivered units,Saree,1275
+Channel orders,Others,1259
+Channel fully delivered orders,Others,1173
+Channel fully delivered rate (%),Others,93.17
+Channel orders,Ajio,1913
+Channel fully delivered orders,Ajio,1776
+Channel fully delivered rate (%),Ajio,92.84
+Channel orders,Nalli,1477
+Channel fully delivered orders,Nalli,1368
+Channel fully delivered rate (%),Nalli,92.62
+Channel orders,Myntra,7079
+Channel fully delivered orders,Myntra,6542
+Channel fully delivered rate (%),Myntra,92.41
+Channel orders,Meesho,1389
+Channel fully delivered orders,Meesho,1279
+Channel fully delivered rate (%),Meesho,92.08
+Channel orders,Flipkart,6554
+Channel fully delivered orders,Flipkart,6030
+Channel fully delivered rate (%),Flipkart,92.0
+Channel orders,Amazon,10607
+Channel fully delivered orders,Amazon,9727
+Channel fully delivered rate (%),Amazon,91.7

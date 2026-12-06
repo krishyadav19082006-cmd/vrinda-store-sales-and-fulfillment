@@ -1,0 +1,25 @@
+// Add each expression as a separate measure in Power BI Desktop.
+
+// Model table: Store Orders
+Unique Orders = DISTINCTCOUNT('Store Orders'[Order ID])
+
+// Model table: Store Orders
+Delivered Sales = CALCULATE(SUM('Store Orders'[Amount]), KEEPFILTERS('Store Orders'[Status] = "Delivered"))
+
+// Model table: Store Orders
+Delivered Units = CALCULATE(SUM('Store Orders'[Quantity]), KEEPFILTERS('Store Orders'[Status] = "Delivered"))
+
+// Model table: Store Orders
+Order-Channel Pairs = COUNTROWS(SUMMARIZE('Store Orders', 'Store Orders'[Channel], 'Store Orders'[Order ID]))
+
+// Model table: Store Orders
+Fully Delivered Orders by Channel = VAR OrdersByChannel =
+    ADDCOLUMNS(
+        SUMMARIZE('Store Orders', 'Store Orders'[Channel], 'Store Orders'[Order ID]),
+        "NonDeliveredLines", CALCULATE(COUNTROWS('Store Orders'), KEEPFILTERS('Store Orders'[Status] <> "Delivered"))
+    )
+RETURN
+    COUNTROWS(FILTER(OrdersByChannel, COALESCE([NonDeliveredLines], 0) = 0))
+
+// Model table: Store Orders
+Fully Delivered Rate = DIVIDE([Fully Delivered Orders by Channel], [Order-Channel Pairs])
